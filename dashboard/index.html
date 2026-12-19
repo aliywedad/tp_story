@@ -1,0 +1,25 @@
+<!doctype html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>لوحة متابعة مكتبة اقرأ معي</title>
+  <meta name="description" content="لوحة متابعة مكتبة اقرأ معي (نواكشوط): الرصيد، الإعارات، الرفوف، الفهرس وجودة البطاقات. Tableau de bord de la bibliothèque Iqraa Ma3i.">
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div class="chargement">جارٍ تحميل البيانات…</div>
+  </div>
+  <noscript>هذه اللوحة تحتاج إلى تفعيل JavaScript.</noscript>
+
+  <!-- Tout est local (dossier lib) : aucune bibliothèque chargée depuis Internet -->
+  <script src="lib/d3.v7.9.0.min.js"></script>
+  <script src="lib/react.18.3.1.min.js"></script>
+  <script src="lib/react-dom.18.3.1.min.js"></script>
+  <script src="lib/htm.3.1.1.umd.js"></script>
+  <script src="normaliser.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
